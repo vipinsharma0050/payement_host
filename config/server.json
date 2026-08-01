@@ -1,0 +1,7 @@
+{
+    "mode": "HTTP",
+    "cloudflare": true,
+    "tls": false,
+    "mtls": false,
+    "environment": "development"
+}
