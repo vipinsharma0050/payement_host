@@ -1,0 +1,51 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and runtime data
+logs/
+*.log
+*.out
+
+# Local databases
+db/*.db
+db/*.sqlite3
+db/*.db-journal
+*.sqlite3
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+config/*.local.json
+config/*.secret.json
+*.pem
+*.key
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

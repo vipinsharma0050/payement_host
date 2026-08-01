@@ -1,0 +1,8 @@
+{
+  "merchantId":"MID000001",
+  "terminalId":"TID000001",
+  "defaultResponse":"00",
+  "delay":0,
+  "timeout":false,
+  "https":false
+}
